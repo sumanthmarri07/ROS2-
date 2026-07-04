@@ -1,0 +1,8 @@
+print("=== ROS2 + MoveIt2 Style Demo (Simulation) ===")
+print("This is a placeholder for ROS2 Motion Planning Pipeline")
+print("In real setup, this would use MoveIt2 for Panda arm planning.")
+print("\nKey Skills Demonstrated:")
+print("- ROS2 Node Structure")
+print("- MoveIt2 Planning")
+print("- TF2 Transforms")
+print("- Docker/Codespaces Workflow")
